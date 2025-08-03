@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Takatrans</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jolly+Lodger&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Abyssinica+SIL&family=Jolly+Lodger&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Abyssinica+SIL&family=Acme&family=Jolly+Lodger&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="navbar-brand jolly-lodger">TAKATRANS</div>
+
+      <div class="navbar-item-desktop abyssinica-sil-regular">
+        <p>Home</p>
+        <p>Explore</p>
+        <p>About</p>
+        <p>Contact</p>
+      </div>
+
+      <div class="navbar-mobile-toggle" onclick="handleHamburg()">
+        <img
+          width="30"
+          height="30"
+          src="https://img.icons8.com/ios/50/menu--v1.png"
+          alt="Hamburg Menu"
+        />
+      </div>
+    </nav>
+
+    <main>
+      <div class="navbar-item-mobile abyssinica-sil-regular">
+        <p>Home</p>
+        <p>Explore</p>
+        <p>About</p>
+        <p>Contact</p>
+      </div>
+
+      <div class="main-hero-section">
+        <div class="main-hero-section-inner">
+          <img src="./assets/Labuan Bajo.jpg" alt="Hero Image" />
+          <div class="main-hero-section-inner-text acme">
+            <h1>More Than a Journey, It's Your Story</h1>
+            <p>
+              Let Takatrans handle the journey in premium comfort, leaving you
+              free to create every chapter.
+            </p>
+            <div class="main-hero-section-inner-text-cta">
+              <button type="button">Book Now</button>
+              <p>Limited Seats Available!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="main-popular-destinations abyssinica-sil">
+        <h3>Best Pickups</h3>
+        <div class="main-popular-destinations-card-container">
+          <div class="main-popular-destinations-card">
+            <img src="./assets/Bromo.jpg" alt="Bromo" />
+            <div class="main-popular-destinations-card-description">
+              <div class="main-popular-destinations-card-cta">
+                <p class="main-popular-destinations-card-place">Bromo</p>
+                <div class="main-popular-destinations-card-btn">
+                  <img
+                    width="20"
+                    height="20"
+                    src="https://img.icons8.com/sf-ultralight-filled/25/FFFFFF/arrow.png"
+                    alt="Arrow"
+                  />
+                </div>
+              </div>
+              <p class="main-popular-destinations-card-price">
+                Rp. 3.000.000 / orang
+              </p>
+            </div>
+          </div>
+
+          <div class="main-popular-destinations-card">
+            <img src="./assets/Komodo Island.jpg" alt="Komodo Island" />
+            <div class="main-popular-destinations-card-description">
+              <div class="main-popular-destinations-card-cta">
+                <p class="main-popular-destinations-card-place">
+                  Komodo Island
+                </p>
+                <div class="main-popular-destinations-card-btn">
+                  <img
+                    width="20"
+                    height="20"
+                    src="https://img.icons8.com/sf-ultralight-filled/25/FFFFFF/arrow.png"
+                    alt="Arrow"
+                  />
+                </div>
+              </div>
+              <p class="main-popular-destinations-card-price">
+                Rp. 3.000.000 / orang
+              </p>
+            </div>
+          </div>
+
+          <div class="main-popular-destinations-card">
+            <img src="./assets/Monkey Forest.jpg" alt="Monkey Forest" />
+            <div class="main-popular-destinations-card-description">
+              <div class="main-popular-destinations-card-cta">
+                <p class="main-popular-destinations-card-place">
+                  Monkey Forest
+                </p>
+                <div class="main-popular-destinations-card-btn">
+                  <img
+                    width="20"
+                    height="20"
+                    src="https://img.icons8.com/sf-ultralight-filled/25/FFFFFF/arrow.png"
+                    alt="Arrow"
+                  />
+                </div>
+              </div>
+              <p class="main-popular-destinations-card-price">
+                Rp. 3.000.000 / orang
+              </p>
+            </div>
+          </div>
+
+          <div class="main-popular-destinations-card">
+            <img src="./assets/Borobudur.jpg" alt="Borobudur" />
+            <div class="main-popular-destinations-card-description">
+              <div class="main-popular-destinations-card-cta">
+                <p class="main-popular-destinations-card-place">Borobudur</p>
+                <div class="main-popular-destinations-card-btn">
+                  <img
+                    width="20"
+                    height="20"
+                    src="https://img.icons8.com/sf-ultralight-filled/25/FFFFFF/arrow.png"
+                    alt="Arrow"
+                  />
+                </div>
+              </div>
+              <p class="main-popular-destinations-card-price">
+                Rp. 3.000.000 / orang
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="main-testimonials abyssinica-sil">
+        <h3>What They Say?</h3>
+
+        <div class="main-testimonials-card-container">
+          <div class="main-testimonials-card">
+            <div class="main-testimonials-card-profile"></div>
+            <div class="main-testimonials-card-text">
+              <p>
+                Perjalanan keluarga kami ke Bromo menjadi pengalaman yang luar
+                biasa berkat Takatrans. Armadanya sangat nyaman dan bersih,
+                membuat anak-anak betah selama di jalan. Sangat
+                direkomendasikan!
+              </p>
+              <p>
+                – Sarah Budiman, Tangerang <br />
+                (Trip to Bromo, 8 passengers)
+              </p>
+            </div>
+          </div>
+
+          <div class="main-testimonials-card">
+            <div class="main-testimonials-card-profile"></div>
+            <div class="main-testimonials-card-text">
+              <p>
+                Saya menggunakan layanan Takatrans untuk acara outing kantor,
+                dan seluruh tim sangat terkesan. Takatrans adalah pilihan
+                terbaik untuk perjalanan grup yang butuh keandalan.
+              </p>
+              <p>
+                – Setyo Santoso, Jakarta <br />
+                (Trip to Bali, 20 passengers)
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-content abyssinica-sil">
+        <div class="footer-content-upper">
+          <div class="footer-content-company">
+            <div class="footer-content-brand jolly-lodger">Takatrans</div>
+            <p class="footer-content-info">
+              Jl. Contoh No. 123, Jakarta <br />
+              (021) 123-4567 <br />
+              info@takatrans.com
+            </p>
+          </div>
+
+          <div class="footer-content-menu">
+            <div class="footer-content-about">
+              <p>About us</p>
+              <p>Our guides</p>
+              <p>Blog</p>
+              <p>Contact us</p>
+            </div>
+
+            <div class="footer-content-faq">
+              <p>FAQ</p>
+              <p>Personal trip</p>
+              <p>Group trip</p>
+              <p>Payment</p>
+            </div>
+
+            <div class="footer-content-further-info">
+              <p>Further Information</p>
+              <p>Terms of use</p>
+              <p>Privacy policy</p>
+              <p>Health & safety</p>
+            </div>
+          </div>
+        </div>
+        <hr />
+        <div class="footer-content-lower">
+          <p>&copy; Copyright 2025 Takatrans</p>
+          <div class="footer-content-social-media">
+            <img
+              width="35"
+              height="35"
+              src="https://img.icons8.com/ios-filled/35/1877f2/facebook-new.png"
+              alt="facebook-new"
+            />
+            <img
+              width="40"
+              height="40"
+              src="https://img.icons8.com/fluency/40/instagram-new.png"
+              alt="instagram-new"
+            />
+            <img
+              width="35"
+              height="35"
+              src="https://img.icons8.com/ios-glyphs/35/twitterx--v2.png"
+              alt="twitterx--v2"
+            />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function handleHamburg() {
+        const menu = document.querySelector(".navbar-item-mobile");
+        menu.classList.toggle("show");
+      }
+    </script>
+  </body>
+</html>

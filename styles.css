@@ -1,0 +1,495 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p {
+  margin: 0;
+  padding: 0;
+  font-weight: unset;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.jolly-lodger {
+  font-family: "Jolly Lodger", system-ui;
+}
+
+.abyssinica-sil {
+  font-family: "Abyssinica SIL", serif;
+}
+
+.acme {
+  font-family: "Acme", sans-serif;
+}
+
+nav {
+  display: flex;
+  width: 100%;
+  padding: 1rem;
+  position: relative;
+}
+
+nav .navbar-brand {
+  font-size: 30px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+nav .navbar-item-desktop {
+  display: flex;
+  width: 20rem;
+  margin: 0 auto;
+  justify-content: space-between;
+  column-gap: 0.5rem;
+  font-size: clamp(0.875rem, 0.7357rem + 0.5714vw, 1.25rem);
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+nav .navbar-item-desktop p:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+nav .navbar-mobile-toggle {
+  display: none;
+}
+
+main {
+  width: 100%;
+}
+
+main .navbar-item-mobile {
+  display: none;
+}
+
+main .main-hero-section {
+  padding: 0 1rem;
+  margin: 0 auto;
+  margin-bottom: 5rem;
+}
+
+main .main-hero-section .main-hero-section-inner {
+  aspect-ratio: 2.06 / 1;
+  position: relative;
+}
+
+main .main-hero-section .main-hero-section-inner img {
+  border-radius: 20px;
+  filter: contrast(0.75);
+}
+
+main .main-hero-section .main-hero-section-inner-text {
+  padding: 4rem;
+  color: white;
+
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+main .main-hero-section .main-hero-section-inner-text h1 {
+  font-size: clamp(1.5rem, -0.2643rem + 7.2381vw, 6.25rem);
+  width: 90%;
+}
+
+main .main-hero-section .main-hero-section-inner-text > p {
+  font-size: clamp(0.875rem, 0.5036rem + 1.5238vw, 1.875rem);
+  width: 75%;
+  margin-bottom: 2rem;
+}
+
+main .main-hero-section .main-hero-section-inner-text-cta {
+  display: flex;
+  align-items: center;
+  column-gap: 1rem;
+}
+
+main .main-hero-section .main-hero-section-inner-text-cta button {
+  border: none;
+  font-weight: bold;
+  font-size: clamp(0.875rem, 0.7357rem + 0.5714vw, 1.25rem);
+  cursor: pointer;
+  width: 150px;
+  height: 50px;
+  background-color: white;
+  border-radius: 10px;
+  text-align: center;
+}
+
+main .main-hero-section .main-hero-section-inner-text-cta p {
+  font-size: clamp(0.875rem, 0.7357rem + 0.5714vw, 1.25rem);
+}
+
+main .main-popular-destinations {
+  width: 92.5%;
+  margin: 0 auto 5rem;
+}
+
+main .main-popular-destinations > h3 {
+  margin-bottom: 1rem;
+  font-size: clamp(1rem, 0.5589rem + 1.8095vw, 2.1875rem);
+}
+
+main .main-popular-destinations-card-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 2rem;
+}
+
+main .main-popular-destinations-card {
+  width: clamp(9.375rem, 5.8929rem + 14.2857vw, 18.75rem);
+  height: clamp(17.1875rem, 10.8036rem + 26.1905vw, 34.375rem);
+  aspect-ratio: 6 / 11;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+}
+
+main .main-popular-destinations-card > img {
+  width: clamp(9.375rem, 5.8929rem + 14.2857vw, 18.75rem);
+  height: clamp(12.5rem, 7.8571rem + 19.0476vw, 25rem);
+  aspect-ratio: 3/4;
+  border-radius: 10px;
+}
+
+main .main-popular-destinations-card-description {
+  width: 100%;
+  padding: 1rem;
+}
+
+main .main-popular-destinations-card-cta {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+main .main-popular-destinations-card-place {
+  font-size: clamp(0.875rem, 0.6196rem + 1.0476vw, 1.5625rem);
+}
+
+main .main-popular-destinations-card-btn {
+  border-radius: 100%;
+  background-color: black;
+  width: clamp(1.5625rem, 0.9821rem + 2.381vw, 3.125rem);
+  height: clamp(1.5625rem, 0.9821rem + 2.381vw, 3.125rem);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+}
+
+main .main-popular-destinations-card-price {
+  font-size: clamp(0.75rem, 0.5643rem + 0.7619vw, 1.25rem);
+}
+
+main .main-testimonials {
+  width: 92.5%;
+  margin: 0 auto 2rem;
+}
+
+main .main-testimonials > h3 {
+  margin-bottom: 1rem;
+  font-size: clamp(1rem, 0.5589rem + 1.8095vw, 2.1875rem);
+}
+
+main .main-testimonials-card-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+main .main-testimonials-card {
+  width: clamp(18.75rem, 11.7857rem + 28.5714vw, 37.5rem);
+  height: clamp(8.1875rem, 4.8446rem + 13.7143vw, 17.1875rem);
+  aspect-ratio: 25 / 12;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  padding: 2rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: clamp(0.875rem, 0.7821rem + 0.381vw, 1.125rem);
+}
+
+main .main-testimonials-card-profile {
+  width: clamp(6.5rem, 4.2714rem + 9.1429vw, 12.5rem);
+  height: clamp(6.5rem, 4.2714rem + 9.1429vw, 12.5rem);
+  aspect-ratio: 1;
+  border-radius: 100%;
+  background-color: #ececec;
+}
+
+main .main-testimonials-card-text {
+  width: 55%;
+  text-align: justify;
+}
+
+main .main-testimonials-card-text > p:last-child {
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+
+footer {
+  width: 100%;
+  padding: 2rem;
+}
+
+footer .footer-content {
+  aspect-ratio: 14 / 3;
+  background-color: #ececec;
+  border-radius: 20px;
+  padding: 1rem 2rem;
+}
+
+footer .footer-content-upper {
+  display: flex;
+}
+
+footer .footer-content-company {
+  margin-right: auto;
+}
+
+footer .footer-content-about > p:first-child,
+footer .footer-content-faq > p:first-child,
+footer .footer-content-further-info > p:first-child {
+  font-size: clamp(1rem, 0.7911rem + 0.8571vw, 1.5625rem) !important;
+  color: black !important;
+}
+
+footer .footer-content-about,
+footer .footer-content-faq,
+footer .footer-content-further-info {
+  font-size: clamp(0.875rem, 0.7357rem + 0.5714vw, 1.25rem);
+  color: #808080;
+  margin-top: 1rem;
+}
+
+footer .footer-content-brand {
+  font-size: clamp(3.125rem, 1.9643rem + 4.7619vw, 6.25rem);
+  font-weight: bold;
+
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+footer .footer-content-info {
+  font-size: clamp(0.875rem, 0.7821rem + 0.381vw, 1.125rem);
+  color: #808080;
+}
+
+footer .footer-content-menu {
+  width: 60%;
+  display: flex;
+  justify-content: space-between;
+}
+
+footer hr {
+  margin: 1rem 0;
+  height: 1.5px;
+  background-color: black;
+  border: none;
+}
+
+footer .footer-content-lower {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer .footer-content-lower > p {
+  font-size: clamp(0.875rem, 0.7357rem + 0.5714vw, 1.25rem);
+}
+
+footer .footer-content-social-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 0.5rem;
+}
+
+footer .footer-content-social-media img {
+  cursor: pointer;
+}
+
+@media screen and (max-width: 1024px) {
+  main .main-testimonials-card-container {
+    display: flex;
+    flex-direction: column;
+    row-gap: 2rem;
+  }
+
+  main .main-testimonials-card {
+    height: fit-content;
+    aspect-ratio: unset;
+    width: 80%;
+  }
+
+  main .main-testimonials-card-text {
+    width: 60%;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  main {
+    position: relative;
+  }
+
+  nav {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  nav .navbar-item-desktop {
+    display: none;
+  }
+
+  main .navbar-item-mobile {
+    display: none;
+    width: 100%;
+    background-color: white;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .navbar-item-mobile.show {
+    display: block;
+    opacity: 1;
+  }
+
+  main .navbar-item-mobile p {
+    font-size: 1rem;
+    padding: 1rem 0;
+    text-align: center;
+  }
+
+  nav .navbar-mobile-toggle {
+    display: block;
+  }
+
+  main .main-hero-section {
+    margin-bottom: 2rem;
+  }
+
+  main .main-hero-section .main-hero-section-inner-text {
+    padding: 1rem;
+  }
+
+  main .main-hero-section .main-hero-section-inner-text h1 {
+    width: 100%;
+  }
+
+  main .main-hero-section .main-hero-section-inner-text > p {
+    width: 100%;
+    margin-bottom: 0.75rem;
+  }
+
+  main .main-hero-section .main-hero-section-inner-text-cta {
+    display: flex;
+    align-items: center;
+    column-gap: 1rem;
+  }
+
+  main .main-hero-section .main-hero-section-inner-text-cta button {
+    width: 80px;
+    height: 20px;
+    border-radius: 5px;
+  }
+
+  main .main-popular-destinations {
+    width: 80%;
+  }
+
+  main .main-popular-destinations-card {
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.5);
+  }
+
+  main .main-popular-destinations-card-description {
+    padding: 0.5rem;
+  }
+
+  main .main-testimonials {
+    width: 80%;
+  }
+
+  main .main-testimonials-card {
+    width: 100%;
+    height: fit-content;
+    aspect-ratio: unset;
+    display: block;
+  }
+
+  main .main-testimonials-card-profile {
+    margin: 0 auto 2rem;
+  }
+
+  main .main-testimonials-card-text {
+    width: 100%;
+  }
+
+  footer {
+    padding: 1rem;
+  }
+
+  footer .footer-content-upper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  footer .footer-content-menu {
+    width: 100%;
+  }
+
+  footer .footer-content-menu > div {
+    flex: 1;
+  }
+
+  footer .footer-content-lower {
+    flex-direction: column-reverse;
+    row-gap: 1rem;
+  }
+}
